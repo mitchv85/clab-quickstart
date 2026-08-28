@@ -19,7 +19,7 @@ Pairs well with magic variables
 ### Use the Publicly Available Ubuntu Lab Host
 
 1. Includes `pingcheck.sh` IPv4/IPv6 unicast reachability testing
-2. Includes the [mcast-tools](pip install mcast-tools) package for IPv4/IPV6 multicast testing
+2. Includes the [mcast-tools]([pip install mcast-tools](https://pypi.org/project/mcast-tools/) package for IPv4/IPV6 multicast testing
 3. Can use environment variables to pre-configure the host so that it comes up with the same config every time! :)
 
 Example environment variables use in cLab file:
