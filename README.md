@@ -14,6 +14,10 @@
 
 Very handy [save](https://containerlab.dev/cmd/save/#save-command) command in cLab
 
+```
+containerlab save --copy startup-configs -t topology.clab.yml
+```
+
 Pairs well with magic variables
 
 ### Use the Publicly Available Ubuntu Lab Host
@@ -33,10 +37,6 @@ Example environment variables use in cLab file:
         GW: 10.10.10.1
         UPLINK_MAC: 00:01:01:00:00:01
         TMODE: lacp
-```
-
-```
-containerlab save --copy startup-configs -t mylab.clab.yml
 ```
 
 > [!TIP]
