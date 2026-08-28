@@ -298,3 +298,5 @@ clab-*
 .claude/*
 !.claude/skills
 !.agents/skills
+
+cvaas-token.txt
